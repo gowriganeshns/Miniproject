@@ -4,6 +4,7 @@ from app import models, database
 try:
     from PIL import Image
     import pytesseract
+    password = "12345"
 except ImportError:
     print("PIL or pytesseract not installed.")
     sys.exit(1)
